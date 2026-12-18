@@ -37,10 +37,6 @@ Terminals that report key releases give the most precise control. In a terminal 
 
 Each crossing lasts about seven seconds. Pip and Moss travel by paper plane, sailboat, hot-air balloon, dandelion seed, steam train and cable car. Each ride reveals the next island in a different way. The last bell brings the letter to Dawn.
 
-The run timer pauses during these scenes. Press **Enter** or **Esc** to skip straight to the first line of dialogue. The preview shows the full first crossing and highlights from the rest.
-
-![Pip and Moss travel between the seven islands](docs/crossing.gif)
-
 ## Island guide
 
 All abilities are available from the start. Use the number keys on the title screen to practice the trickiest crossings.
