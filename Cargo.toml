@@ -1,0 +1,8 @@
+[package]
+name = "bellwake"
+version = "0.1.0"
+edition = "2024"
+description = "A Braille terminal platformer about a courier carrying dawn home."
+
+[dependencies]
+crossterm = "0.29"
